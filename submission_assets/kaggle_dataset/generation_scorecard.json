@@ -1,0 +1,60 @@
+{
+  "requested_rows": 50000,
+  "actual_rows": 50000,
+  "columns": [
+    "tx_id",
+    "user_id",
+    "timestamp",
+    "amount",
+    "channel",
+    "merchant_category",
+    "merchant",
+    "label_fraud",
+    "card_present_flag",
+    "device",
+    "fraud_pattern"
+  ],
+  "dataset_type": "credit_card",
+  "fraud_rate_actual": 0.01,
+  "fraud_rate_requested": 0.01,
+  "fraud_rows": 500,
+  "fraud_pattern_distribution": {
+    "legitimate": 49500,
+    "velocity_burst": 100,
+    "risky_merchant": 100,
+    "card_not_present": 100,
+    "night_activity": 100,
+    "high_amount": 100
+  },
+  "amount_stats": {
+    "mean": 1547.73,
+    "std": 1796.81,
+    "min": 0.02,
+    "max": 88612.56,
+    "median": 1052.5
+  },
+  "merchant_distribution": {
+    "groceries": 0.25,
+    "food": 0.248,
+    "others": 0.201,
+    "utilities": 0.197,
+    "rent": 0.103,
+    "luxury": 0.001,
+    "travel": 0.001,
+    "electronics": 0.0,
+    "retail": 0.0
+  },
+  "channel_distribution": {
+    "upi": 0.449,
+    "card": 0.299,
+    "neft": 0.252
+  },
+  "time_range": {
+    "start": "2025-01-01 00:06:00",
+    "end": "2025-12-31 00:00:00",
+    "span_days": 363
+  },
+  "status": "ok",
+  "generated_at": "2026-12-16T18:18:05.337447",
+  "integrity_hash": "128f31d99586"
+}

@@ -1,0 +1,11 @@
+{
+  "model_type": "RandomForestClassifier",
+  "training_dataset": "SyntheticLake generated credit-card transactions",
+  "training_seed": 42,
+  "test_seed": 2026,
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "fraud_rate": 0.01,
+  "decision_threshold": 0.5
+}
